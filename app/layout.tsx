@@ -8,7 +8,7 @@ import Header from '@/components/header'
 import { getAllPosts } from '@/lib/api'
 import { BLOG_DESCRIPTION, BLOG_TITLE, HOME_OG_IMAGE_URL } from '@/lib/constants'
 import { postHref } from '@/lib/post-utils'
-import { projects } from '@/lib/projects'
+import { products, projects } from '@/lib/projects'
 
 export const metadata = {
   metadataBase: process.env.NEXT_PUBLIC_SITE_URL,
@@ -52,6 +52,7 @@ export default async function RootLayout({ children }) {
   const searchItems = [
     ...posts.map((post) => ({ title: post.title, href: postHref(post), kind: 'Article' })),
     ...digests.map((post) => ({ title: post.title, href: postHref(post), kind: 'Digest' })),
+    ...products.map((product) => ({ title: product.title, href: product.url, kind: 'Project' })),
     ...projects
       .filter((project) => project.url || project.repo)
       .map((project) => ({ title: project.title, href: project.url || project.repo, kind: 'Project' })),

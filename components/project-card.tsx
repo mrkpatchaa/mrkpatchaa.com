@@ -6,7 +6,7 @@ export default function ProjectCard({ project }: { project: Project }) {
   const primaryLink = project.url || project.repo
   return (
     <article className="project-entry">
-      <h2>
+      <h3>
         {primaryLink ? (
           <a href={primaryLink}>
             {project.title}{' '}
@@ -17,7 +17,7 @@ export default function ProjectCard({ project }: { project: Project }) {
         ) : (
           project.title
         )}
-      </h2>
+      </h3>
       <div>
         <p>{project.description}</p>
         {project.image && (
