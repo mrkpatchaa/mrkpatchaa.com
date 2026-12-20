@@ -7,6 +7,39 @@ export interface Project {
   tags?: string[]
 }
 
+/** A commercial product: no source link and no technology list. */
+export interface Product {
+  title: string
+  /** One sentence that says what the product does for its user. */
+  pitch: string
+  description: string
+  url: string
+  icon: string
+  /** Short public facts in place of a technology list: what it is, where it runs. */
+  facts: string[]
+}
+
+export const products: Product[] = [
+  {
+    title: 'Snowlan',
+    pitch: 'Shake your phone, get one activity to do with the kids right now.',
+    description:
+      'A family idea box for parents of children aged 3 to 12. It filters a catalogue of 200+ activities by weather, time and energy, and plans the day in three slots. It works offline, with no account and no tracking.',
+    url: 'https://snowlan.app',
+    icon: '/assets/projects/snowlan.png',
+    facts: ['Mobile app', 'iOS & Android', 'English · Français · Español'],
+  },
+  {
+    title: 'Assigamé',
+    pitch: 'The classifieds marketplace for Togo.',
+    description:
+      'People and shops list what they sell, buyers find it by category and place, and the two sides talk in a built-in chat.',
+    url: 'https://www.assigame.com',
+    icon: '/assets/projects/assigame.png',
+    facts: ['Marketplace', 'Web & mobile', 'Togo'],
+  },
+]
+
 export const projects: Project[] = [
   {
     title: 'tuya-open-meteo',

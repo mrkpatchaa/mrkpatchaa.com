@@ -4,7 +4,7 @@ import DateFormatter from '@/components/date-formatter'
 import PostPreview from '@/components/post-preview'
 import { getAllPosts } from '@/lib/api'
 import { postHref, readingTime } from '@/lib/post-utils'
-import { projects } from '@/lib/projects'
+import { products, projects } from '@/lib/projects'
 
 export default async function Index() {
   const [posts, digests] = await Promise.all([getAllPosts(), getAllPosts(false, true)])
@@ -71,6 +71,12 @@ export default async function Index() {
           <div className="section-label">
             <h2 id="projects-title">04 — Projects</h2>
           </div>
+          {products.map((product) => (
+            <a className="project-link" key={product.title} href={product.url}>
+              <span>{product.title}</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          ))}
           {projects.map((project) => (
             <a className="project-link" key={project.title} href={project.url || project.repo}>
               <span>{project.title}</span>
