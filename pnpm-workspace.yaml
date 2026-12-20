@@ -5,6 +5,9 @@ allowBuilds:
 # the major its parents already accept. Drop a line once its parents ship the
 # fixed version themselves.
 overrides:
+  # Keep the React types on the versions the app is written against.
+  '@types/react': 19.3.3
+  '@types/react-dom': 19.3.0
   'cross-spawn@>=7.0.0 <7.1.2': 7.1.2
   'ws@>=7.0.0 <7.5.14': 7.5.15
   'brace-expansion@<1.1.21': 1.1.22

@@ -7,6 +7,7 @@ import MoreStories from '@/components/more-stories'
 import PostBody from '@/components/post-body'
 import PostHeader from '@/components/post-header'
 import { getAllDigestYears, getAllPosts, getPostBySlug, getPostsByYear } from '@/lib/api'
+import { SITE_URL } from '@/lib/constants'
 import markdownToHtml from '@/lib/markdownToHtml'
 
 function isYearParam(slug: string): boolean {
@@ -22,7 +23,7 @@ export async function generateMetadata(
     return {
       title: `Weekly digests ${slug}`,
       alternates: {
-        canonical: `${process.env.NEXT_PUBLIC_SITE_URL}/digest/${slug}`,
+        canonical: `${SITE_URL}/digest/${slug}`,
       },
     }
   }
@@ -35,7 +36,7 @@ export async function generateMetadata(
     return {
       title: post.title,
       alternates: {
-        canonical: `${process.env.NEXT_PUBLIC_SITE_URL}/digest/${slug}`,
+        canonical: `${SITE_URL}/digest/${slug}`,
       },
       openGraph: {
         ...parentOg,

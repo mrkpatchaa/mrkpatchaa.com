@@ -1,12 +1,13 @@
 import ProductEntry from '@/components/product-entry'
 import ProjectsGrid from '@/components/projects-grid'
+import { SITE_URL } from '@/lib/constants'
 import { products, projects } from '@/lib/projects'
 
 export const generateMetadata = async () => {
   return {
     title: 'Projects',
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_SITE_URL}/projects`,
+      canonical: `${SITE_URL}/projects`,
     },
   }
 }

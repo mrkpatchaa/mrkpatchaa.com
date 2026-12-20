@@ -6,12 +6,12 @@ import Container from '@/components/container'
 import Footer from '@/components/footer'
 import Header from '@/components/header'
 import { getAllPosts } from '@/lib/api'
-import { BLOG_DESCRIPTION, BLOG_TITLE, HOME_OG_IMAGE_URL } from '@/lib/constants'
+import { BLOG_DESCRIPTION, BLOG_TITLE, HOME_OG_IMAGE_URL, SITE_URL } from '@/lib/constants'
 import { postHref } from '@/lib/post-utils'
 import { products, projects } from '@/lib/projects'
 
 export const metadata = {
-  metadataBase: process.env.NEXT_PUBLIC_SITE_URL,
+  metadataBase: new URL(SITE_URL),
   title: {
     default: BLOG_TITLE,
     template: `%s | ${BLOG_TITLE}`,
@@ -28,7 +28,7 @@ export const metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: process.env.NEXT_PUBLIC_SITE_URL,
+    url: SITE_URL,
     title: BLOG_TITLE,
     description: BLOG_DESCRIPTION,
     siteName: BLOG_TITLE,
