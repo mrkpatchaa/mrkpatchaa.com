@@ -3,12 +3,13 @@ import Link from 'next/link'
 import DigestYearSwitcher from '@/components/digest-year-switcher'
 import MoreStories from '@/components/more-stories'
 import { getAllDigestYears, getPostsByYear } from '@/lib/api'
+import { SITE_URL } from '@/lib/constants'
 
 export const generateMetadata = async () => {
   return {
     title: 'Weekly digests',
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_SITE_URL}/digest`,
+      canonical: `${SITE_URL}/digest`,
     },
   }
 }

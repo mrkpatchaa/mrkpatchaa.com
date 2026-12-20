@@ -5,6 +5,7 @@ import { notFound } from 'next/navigation'
 import PostBody from '@/components/post-body'
 import PostHeader from '@/components/post-header'
 import { getAllPosts, getPostBySlug } from '@/lib/api'
+import { SITE_URL } from '@/lib/constants'
 import markdownToHtml from '@/lib/markdownToHtml'
 
 export async function generateMetadata(
@@ -23,21 +24,21 @@ export async function generateMetadata(
       title: post.title,
       // description: listingSeoMeta.description,
       alternates: {
-        canonical: `${process.env.NEXT_PUBLIC_SITE_URL}/read/${slug}`,
+        canonical: `${SITE_URL}/read/${slug}`,
       },
       openGraph: {
         ...parentOg,
         title: post.title,
-        // canonical: `${process.env.NEXT_PUBLIC_SITE_URL}/read/${slug}`,
+        // canonical: `${SITE_URL}/read/${slug}`,
         // description: listingSeoMeta.description,
         // images: listingSeoMeta.images?.length
         //   ? listingSeoMeta.images.map((image) => getListingImageUrl(supabase, image, 'full'))
-        //   : [`${process.env.NEXT_PUBLIC_SITE_URL}/no-image.png`],
+        //   : [`${SITE_URL}/no-image.png`],
       },
       twitter: {
         // images: listingSeoMeta.images?.length
         //   ? getListingImageUrl(supabase, listingSeoMeta.images[0], 'full')
-        //   : `${process.env.NEXT_PUBLIC_SITE_URL}/no-image.png`,
+        //   : `${SITE_URL}/no-image.png`,
       },
     }
   } catch (error) {

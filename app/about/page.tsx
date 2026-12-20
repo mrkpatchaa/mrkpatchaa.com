@@ -1,5 +1,7 @@
 import { notFound } from 'next/navigation'
 
+import { SITE_URL } from '@/lib/constants'
+
 import PostBody from '../../components/post-body'
 import { getPostBySlug } from '../../lib/api'
 import markdownToHtml from '../../lib/markdownToHtml'
@@ -8,7 +10,7 @@ export const generateMetadata = async () => {
   return {
     title: 'About',
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_SITE_URL}/about`,
+      canonical: `${SITE_URL}/about`,
     },
   }
 }
