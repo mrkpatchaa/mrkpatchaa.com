@@ -3,4 +3,4 @@
 :HL["https://mrkpatchaa.com/_next/static/chunks/37mx4dkfnr-gn.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"about","h":64,"c":"$Q2"}]]
-0:{"b":"aB3z95FEFWr_vEgL2mDA3","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"cbz6Y53UYkExLCsL0w0F5","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
