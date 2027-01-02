@@ -11,7 +11,7 @@ web
 The owner comes first: the site is a learning notebook, and writing on it is a way to learn. Readers are welcome, in this order of everyday use:
 
 - **Developer peers** read the articles and the weekly reading digests, and use the open-source projects.
-- **Product users** find the owner's commercial apps (Snowlan, Assigamé) from the Projects page and click through to them.
+- **Product users** find the owner's apps (Snowlan, Assigamé, Bead Time) from the Projects page and click through to them.
 - **Clients and employers** look the owner up to see what they write and build before they get in touch.
 
 ## Product Purpose
