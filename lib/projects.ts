@@ -7,7 +7,7 @@ export interface Project {
   tags?: string[]
 }
 
-/** A commercial product: no source link and no technology list. */
+/** An app the owner makes and runs: no source link and no technology list. */
 export interface Product {
   title: string
   /** One sentence that says what the product does for its user. */
@@ -38,9 +38,26 @@ export const products: Product[] = [
     icon: '/assets/projects/assigame.png',
     facts: ['Marketplace', 'Web & mobile', 'Togo'],
   },
+  {
+    title: 'Bead Time',
+    pitch: 'Ironing bead designs for kids, peg for peg.',
+    description:
+      'More than 90 designs for the IKEA PYSSLA heart, circle and small square boards, plus letters and numbers. It shows one colour at a time and how many beads to find. Kids can also draw their own. There is no account, and it is not made by IKEA.',
+    url: 'https://beads.mrkpatchaa.com',
+    icon: '/assets/projects/bead-time.png',
+    facts: ['Web app', 'For kids', 'English · Français'],
+  },
 ]
 
 export const projects: Project[] = [
+  {
+    title: 'Storage Fit',
+    description:
+      'Plans how boxes and organizers fit inside drawers, shelves and cupboards. You enter the sizes, and it proposes layouts with front, top, side and 3D views. It runs in the browser, works offline and needs no account.',
+    url: 'https://storage-fit.mrkpatchaa.com',
+    repo: 'https://github.com/mrkpatchaa/storage-fit',
+    tags: ['JavaScript', '3D', 'PWA', 'No dependencies'],
+  },
   {
     title: 'tuya-open-meteo',
     description:
